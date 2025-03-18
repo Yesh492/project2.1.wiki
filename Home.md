@@ -11,14 +11,6 @@ All AI-generated insights are securely stored in Google Firestore, enabling user
 
 The project is built on a modern tech stack using NodeJS, Express, and ReactJS, deployed on Google Cloud Run for scalability and performance.
 
-# Mockups:
-***
-
-
-<img width="1058" alt="Screenshot 2025-03-18 at 2 09 59 AM" src="https://github.com/user-attachments/assets/a10c4369-c753-490e-bf21-9be9c2f36b26" />
-<img width="1067" alt="Screenshot 2025-03-18 at 2 10 39 AM" src="https://github.com/user-attachments/assets/2ac6d141-650d-417d-acbb-f2f0210ad7d0" />
-<img width="1064" alt="Screenshot 2025-03-18 at 2 10 57 AM" src="https://github.com/user-attachments/assets/7f1ad082-9cc1-4b75-b890-bf50c3d816d6" />
-
 
 # Purpose & Key Features
 Energiaa’s mission is to use AI to help users connect their daily life moments to mindful meditation practices. The application will:
@@ -43,6 +35,21 @@ Daily affirmations or journal prompts based on mood indicators.
 User History Dashboard — Users can revisit analyzed photos, view saved meditation techniques, and track changes in emotional well-being over time.
 User Interaction & Data Storage
 Users log in via Pinterest or Google Photos, import photos, and initiate AI analysis. Results are displayed and securely stored in Google Firestore, allowing users to return and refine their meditation recommendations or export their personal meditation logs.
+
+# Flowchart:
+
+![image](https://github.com/user-attachments/assets/a86bed54-0ef7-4c23-8305-1fece4fc5e6d)
+
+
+# Mockups:
+***
+
+
+<img width="1058" alt="Screenshot 2025-03-18 at 2 09 59 AM" src="https://github.com/user-attachments/assets/a10c4369-c753-490e-bf21-9be9c2f36b26" />
+<img width="1067" alt="Screenshot 2025-03-18 at 2 10 39 AM" src="https://github.com/user-attachments/assets/2ac6d141-650d-417d-acbb-f2f0210ad7d0" />
+<img width="1064" alt="Screenshot 2025-03-18 at 2 10 57 AM" src="https://github.com/user-attachments/assets/7f1ad082-9cc1-4b75-b890-bf50c3d816d6" />
+
+
 
 What Makes Energiaa Unique?
 Energiaa stands out by blending computer vision, generative AI, and mindfulness practices into one unified experience. It transforms everyday visuals into deeply personal wellness suggestions and meditation routines. The application’s ability to provide personalized, dynamic, and scientifically informed meditation guidance — along with tracking historical mood patterns — makes Energiaa a groundbreaking tool for users seeking daily mindfulness rooted in real-life moments.
