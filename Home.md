@@ -46,8 +46,13 @@ Users log in via Pinterest or Google Photos, import photos, and initiate AI anal
 
 
 <img width="1058" alt="Screenshot 2025-03-18 at 2 09 59 AM" src="https://github.com/user-attachments/assets/a10c4369-c753-490e-bf21-9be9c2f36b26" />
-<img width="1067" alt="Screenshot 2025-03-18 at 2 10 39 AM" src="https://github.com/user-attachments/assets/2ac6d141-650d-417d-acbb-f2f0210ad7d0" />
-<img width="1064" alt="Screenshot 2025-03-18 at 2 10 57 AM" src="https://github.com/user-attachments/assets/7f1ad082-9cc1-4b75-b890-bf50c3d816d6" />
+
+<img width="1061" alt="Screenshot 2025-03-20 at 9 52 56 AM" src="https://github.com/user-attachments/assets/0a3ea266-f06d-4fdc-a5c5-ae906e1a82bc" />
+<img width="1064" alt="Screenshot 2025-03-20 at 9 56 27 AM" src="https://github.com/user-attachments/assets/34d947b6-4a87-4ded-aa06-79d9640ba7b1" />
+
+
+
+
 
 
 
